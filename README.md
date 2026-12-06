@@ -1,8 +1,8 @@
-# OSS Requirement Change Benchmark (v1.0.0)
+# OSS Requirement Change Benchmark (v1.1.0)
 
 A multi-project benchmark of how software requirements change between releases, with human-validated Partial/Full labels and a forward-in-time test of whether requirement change can be predicted.
 
-**Version:** 1.0.0 (2026-11-25) · **Author:** Tayyaba Kalsoom (PMAS-Arid Agriculture University / NUTECH) · **DOI:** _to be added after archiving on Zenodo_
+**Version:** 1.1.0 (2026-12-06) · **Author:** Tayyaba Kalsoom (PMAS-Arid Agriculture University / NUTECH) · **DOI:** _to be added after archiving on Zenodo_
 
 ## What is in this repository
 
@@ -10,7 +10,7 @@ A multi-project benchmark of how software requirements change between releases, 
 |---|---|
 | `data/file_level/` | `requirement_change_699.csv`: 699 requirement-level records (iTrust2, GitLab, Diaspora, Sylius) across consecutive releases, labelled Unchanged / Partial / Full |
 | `data/scenario_level/` | Per-scenario release histories (gzip-compressed CSV): Sylius (38,864 observations, 34 release pairs), Diaspora (10,828; 49 pairs), GitLab (23,424; 62 pairs) |
-| `data/human_labels/` | Two independent raters' Partial/Full ratings on 150 pairs (agreement 87.2%, Cohen's kappa 0.745), the filled rater sheets, and the 20 pairs not yet adjudicated |
+| `data/human_labels/` | Partial/Full/Unsure ratings by five raters on the same 150 pairs (`independent_ratings_150_five_raters.csv`; Fleiss' kappa 0.731 on the 146 pairs with five usable ratings, 0.713 with Unsure as a category on all 150), the original two-rater file (agreement 87.2%, Cohen's kappa 0.745), the filled rater sheets, and the 20 pairs not yet adjudicated |
 | `results/` | All result tables used in the paper |
 | `code/` | Scripts that build the datasets and run every experiment |
 

@@ -33,3 +33,6 @@ One row = one scenario present in the old release of a release pair.
 
 ## data/human_labels/independent_ratings_150.csv
 Two independent raters (rater_A, rater_B) rating Partial/Full/Unsure; `agreed` and `agreed_label` give the 130 agreed pairs used as gold labels; `similarity_corrected` is the automatic score.
+
+## data/human_labels/independent_ratings_150_five_raters.csv
+The same 150 pairs rated by five raters (`rater_1` to `rater_5`; `rater_1` and `rater_2` are `rater_A` and `rater_B` of the two-rater file). Values are Partial, Full or Unsure. Columns `ID`, `project`, `version_pair`, `req_id` identify the pair and `similarity_corrected` is the automatic score. Fleiss' kappa is 0.731 on the 146 pairs with five Partial/Full ratings and 0.713 with Unsure kept as a category (150 pairs).
